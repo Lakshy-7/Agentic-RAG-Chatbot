@@ -7,6 +7,14 @@ the most relevant passages.
 **Maintainer / re-engineering:** Lakshy Choudhary. Based on an upstream project,
 see [UPSTREAM_NOTICES.md](UPSTREAM_NOTICES.md).
 
+## Live Demo
+
+Try the deployed Streamlit application:
+
+**[Open Agentic RAG Chatbot](https://agentic-rag-chatbot-tcq9.onrender.com)**
+
+The app is hosted on Render's free tier. It may take a short while to wake up after inactivity. Uploaded files and the local vector database are not guaranteed to persist across restarts or redeployments.
+
 ## Features
 
 - PDF, DOCX, PPTX, CSV, TXT and Markdown upload (several files at once)
