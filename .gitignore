@@ -22,3 +22,6 @@ chroma_persistent_storage/
 Thumbs.db
 ~$*
 *.log
+
+# Dataset source/license not verified
+/examples/Cars Datasets 2025.csv
