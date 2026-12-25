@@ -1,0 +1,7 @@
+[server]
+# Only this computer can reach the app.
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false

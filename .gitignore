@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Uploaded documents and the vector database
+data/uploads/*
+!data/uploads/.gitkeep
+data/chroma_db/
+chroma_persistent_storage/
+
+# OS / Office
+.DS_Store
+Thumbs.db
+~$*
+*.log
